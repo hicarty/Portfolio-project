@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haven Carty · Portfolio</title>
+  <meta name="description" content="Haven Carty: prototype engineer and new business lead. Bio, skills, Integrate services, live portfolio and contact.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700;800&family=Fraunces:ital,opsz,wght@0,9..144,800;1,9..144,300;1,9..144,400&family=DM+Sans:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Haven Carty, home">
+      <svg viewBox="0 0 40 34" aria-hidden="true">
+        <circle cx="13" cy="20" r="10" fill="none" stroke="var(--signal-1)" stroke-width="3.2"/>
+        <circle cx="27" cy="20" r="10" fill="none" stroke="var(--signal-2)" stroke-width="3.2"/>
+        <circle cx="20" cy="11" r="10" fill="none" stroke="var(--signal-3)" stroke-width="3.2"/>
+      </svg>
+      <span>Haven Carty</span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- ===================== Hero ===================== -->
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow rise">Prototype engineer · UK &amp; Ireland</p>
+      <h1 class="rise d1">I design the gap between the device and the app.</h1>
+      <p class="accent-line rise d2">Human-centred design, from the touch point in your hand to the GUI on your screen.</p>
+      <div class="actions rise d3">
+        <a class="btn btn-primary" href="#portfolio">See the work</a>
+        <a class="btn btn-ghost" href="#contact">Get in touch</a>
+      </div>
+      <ul class="stats rise d3" aria-label="At a glance">
+        <li><b>7+</b><span>years' experience</span></li>
+        <li><b>20</b><span>live sites</span></li>
+        <li><b>3</b><span>Integrate ventures</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== About: bio + tabs ===================== -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="section-head">
+        <p class="eyebrow">About me</p>
+        <h2>Trained to design objects. Working as an engineer.</h2>
+        <p class="lead">I'm a software engineer who also leads UX and Agile project management. My degree is in product design, so I work on both halves of a connected product: the physical object people press, hold and wear, and the app that talks to it.</p>
+        <p class="lead">Today I direct Cluster Technology, writing web applications in Blazor, running Scrum ceremonies and UX workshops, and keeping distributed contractors aligned. Through Integrate I help start-ups and SMEs find new business and get their products to market.</p>
+      </div>
+
+      <div class="tabs">
+        <div class="tab-list" role="tablist" aria-label="Background">
+          <button class="tab" role="tab" id="tab-skills" aria-controls="panel-skills" aria-selected="true">Skills</button>
+          <button class="tab" role="tab" id="tab-experience" aria-controls="panel-experience" aria-selected="false" tabindex="-1">Experience</button>
+          <button class="tab" role="tab" id="tab-education" aria-controls="panel-education" aria-selected="false" tabindex="-1">Education</button>
+          <button class="tab" role="tab" id="tab-certification" aria-controls="panel-certification" aria-selected="false" tabindex="-1">Certification</button>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-skills" aria-labelledby="tab-skills" tabindex="0">
+          <dl class="timeline">
+            <div><dt>Front-end development</dt><dd>Responsive web apps and embedded GUIs in HTML, CSS, JavaScript and Blazor</dd></div>
+            <div><dt>UI / UX</dt><dd>UX workshops, design research and customer-focused thinking</dd></div>
+            <div><dt>Agile delivery</dt><dd>Scrum ceremonies, prioritisation and sprint-based working</dd></div>
+            <div><dt>New business</dt><dd>Outreach, lead qualification and partnership structuring</dd></div>
+          </dl>
+          <ul class="chips" aria-label="Tools and languages">
+            <li>Blazor</li><li>.NET</li><li>Entity Framework</li><li>SQL Server</li><li>HTML</li><li>C++</li><li>Arduino</li><li>STM32</li><li>WordPress</li><li>ClickUp</li><li>Miro</li><li>Adobe CC</li>
+          </ul>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-experience" aria-labelledby="tab-experience" tabindex="0" hidden>
+          <dl class="timeline">
+            <div><dt>2025 – now</dt><dd>Director · Cluster Technology</dd></div>
+            <div><dt>2025 – now</dt><dd>Code Your Future · Intro to Digital</dd></div>
+            <div><dt>2018 – 2024</dt><dd>Prototype Engineering Intern · Transpose Software</dd></div>
+            <div><dt>2017 – 2018</dt><dd>UX Apprentice · Lighten</dd></div>
+          </dl>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-education" aria-labelledby="tab-education" tabindex="0" hidden>
+          <dl class="timeline">
+            <div><dt>2018 – 2024</dt><dd>BSc Product Design · De Montfort University, Leicester</dd></div>
+            <div><dt>2017 – 2018</dt><dd>Interim Qualification · De Montfort University</dd></div>
+            <div><dt>School</dt><dd>Computer Science &amp; Physics</dd></div>
+          </dl>
+        </div>
+
+        <div class="tab-panel" role="tabpanel" id="panel-certification" aria-labelledby="tab-certification" tabindex="0" hidden>
+          <dl class="timeline">
+            <div><dt>Agile</dt><dd>Certified Scrum Product Owner</dd></div>
+            <div><dt>The Knowledge Academy</dt><dd>Academy certification</dd></div>
+            <div><dt>UX</dt><dd>Fundamentals of User Experience</dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== Integrate services (Integrate kit band) ===================== -->
+  <section class="integrate" id="services">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Integrate · Services</p>
+        <h2>From pipeline <em>to product.</em></h2>
+        <p class="lead">Strategic account management backed by technical depth, for start-ups and SMEs across the UK &amp; Ireland.</p>
+      </div>
+
+      <ul class="services">
+        <li class="service">
+          <span class="svc-num">01</span>
+          <h3>New Business &amp; Account Management</h3>
+          <p>I identify, qualify and close opportunities, then grow the accounts you win.</p>
+          <details><summary>Read more</summary><p>Strategic outreach, cold LinkedIn campaigns and lead generation, from first contact to signed contract. Structured review cycles and proactive communication keep existing clients focused on outcomes, not short-term transactions.</p></details>
+          <span class="svc-tag">Sales &amp; growth</span>
+        </li>
+        <li class="service">
+          <span class="svc-num">02</span>
+          <h3>Sales &amp; Fundraising Acquisition</h3>
+          <p>Outbound sales, product distribution and brand-ambassador campaigns.</p>
+          <details><summary>Read more</summary><p>We put software and media products in front of the buyers who need them and hand you qualified, warm leads to close. For fundraising partners, trained ambassadors sign up regular supporters to the Code of Fundraising Practice and UK GDPR.</p></details>
+          <span class="svc-tag">Integrate Promotions</span>
+        </li>
+        <li class="service">
+          <span class="svc-num">03</span>
+          <h3>MVP &amp; Proof of Concept</h3>
+          <p>Fixed-price prototyping, from a £50 single page to a £400 landing page and pitch deck.</p>
+          <details><summary>Read more</summary><p>Embedded in your team for bug fixing, DevOps, CI/CD and go-to-market strategy, with Scrum facilitation as a certified Product Owner. Everything is delivered through a clean Git repository that you own.</p></details>
+          <span class="svc-tag">Integrate MVP</span>
+        </li>
+        <li class="service">
+          <span class="svc-num">04</span>
+          <h3>Web Design &amp; CMS</h3>
+          <p>Accessible, responsive websites that load fast and work across browsers.</p>
+          <details><summary>Read more</summary><p>Professional five-page websites on WordPress or Shopify, from design research through to content, from £990 excl. VAT with an optional hosting SLA. Single-page sites deploy straight to GitHub Pages or Netlify.</p></details>
+          <span class="svc-tag">Web</span>
+        </li>
+        <li class="service">
+          <span class="svc-num">05</span>
+          <h3>UI / UX Design</h3>
+          <p>Research-led interfaces built around what your users actually need.</p>
+          <details><summary>Read more</summary><p>User research, information architecture and visual design that fits your brand, run through inclusive UX workshops that bring stakeholders into product decisions.</p></details>
+          <span class="svc-tag">Design</span>
+        </li>
+        <li class="service">
+          <span class="svc-num">06</span>
+          <h3>IoT &amp; Embedded Consulting</h3>
+          <p>Bridging web and hardware for connected products.</p>
+          <details><summary>Read more</summary><p>Front-end development for embedded GUIs, dashboards for IoT devices, and support for existing electronics engineering teams, from STM32 firmware to the cloud.</p></details>
+          <span class="svc-tag">Technical</span>
+        </li>
+      </ul>
+
+      <h3 class="band-sub">The Integrate ventures</h3>
+      <ul class="work-grid">
+        <li class="card int-card">
+          <a class="shot" href="https://hicarty.github.io/5Ws_landing/"><img src="screenshots/5Ws_landing.jpg" alt="Screenshot of Integrate new business account management" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/5Ws_landing/">New Business Account Management</a></h3>
+            <p>Agile-driven account management connecting start-ups to growth.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/5Ws_landing">5Ws_landing</a><span>hicarty.github.io/5Ws_landing</span></p>
+          </div>
+        </li>
+        <li class="card int-card">
+          <a class="shot" href="https://hicarty.github.io/Barto/"><img src="screenshots/Barto.jpg" alt="Screenshot of Integrate Promotions" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/Barto/">Integrate Promotions</a></h3>
+            <p>Outbound sales, brand-ambassador acquisition and product distribution.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/Barto">Barto</a><span>hicarty.github.io/Barto</span></p>
+          </div>
+        </li>
+        <li class="card int-card">
+          <a class="shot" href="https://hicarty.github.io/integrate-agency/"><img src="screenshots/integrate-agency.jpg" alt="Screenshot of Integrate MVP" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/integrate-agency/">Integrate MVP</a></h3>
+            <p>Prototyping packages that take founders from proof of concept to market.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/integrate-agency">integrate-agency</a><span>hicarty.github.io/integrate-agency</span></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== Portfolio ===================== -->
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">Portfolio · GitHub Pages</p>
+        <h2>Products, platforms and the people behind them.</h2>
+        <p class="lead">Every public site I publish, with a screenshot of the live page. The always-current list lives at <a href="https://hicarty.github.io/">hicarty.github.io</a>.</p>
+      </div>
+
+      <ul class="work-grid">
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/havencarty/"><img src="screenshots/havencarty.jpg" alt="Screenshot of the Haven Carty founder page" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/havencarty/">Haven Carty</a></h3>
+            <p>Founder page on designing the gap between the device and the app.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/havencarty">havencarty</a><span>hicarty.github.io/havencarty</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://cv.havencarty.com/"><img src="screenshots/cv.jpg" alt="Screenshot of the career timeline CV" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://cv.havencarty.com/">Career Timeline</a></h3>
+            <p>CV tracing the path from UX apprentice to new business and partnerships.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/CV">CV</a><span>cv.havencarty.com</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/cv_landscape/"><img src="screenshots/cv_landscape.jpg" alt="Screenshot of the landscape CV" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/cv_landscape/">Landscape CV</a></h3>
+            <p>One-page CV for cyber-physical product and delivery roles.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/cv_landscape">cv_landscape</a><span>hicarty.github.io/cv_landscape</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/cluster/"><img src="screenshots/cluster.jpg" alt="Screenshot of the Cluster architecture page" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/cluster/">Cluster Architecture</a></h3>
+            <p>How Cluster nano, an STM32 node, reports building compliance data on site.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/cluster">cluster</a><span>hicarty.github.io/cluster</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/cluster.tech/"><img src="screenshots/cluster.tech.jpg" alt="Screenshot of the HeatFlow R&amp;D landing page" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/cluster.tech/">HeatFlow R&amp;D</a></h3>
+            <p>Landing page for smart central-heating products and thermostat design.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/cluster.tech">cluster.tech</a><span>hicarty.github.io/cluster.tech</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/guitar-amp/"><img src="screenshots/guitar-amp.jpg" alt="Screenshot of the 3D guitar amplifier" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/guitar-amp/">3D Guitar Amplifier</a></h3>
+            <p>An amp cabinet you can rotate and zoom, built with Three.js.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/guitar-amp">guitar-amp</a><span>hicarty.github.io/guitar-amp</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/shop/"><img src="screenshots/shop.jpg" alt="Screenshot of the considered collection shop" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/shop/">A Considered Collection</a></h3>
+            <p>Shop for objects, ideas and independent design projects.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/shop">shop</a><span>hicarty.github.io/shop</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://havencarty.com/"><img src="screenshots/havencarty-com.jpg" alt="Screenshot of the havencarty.com opening-soon page" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://havencarty.com/">havencarty.com</a> <span class="pill">Opening soon</span></h3>
+            <p>The Haven Carty storefront, behind a password until launch.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/grantscott">grantscott</a><span>havencarty.com</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/DMCFinder/"><img src="screenshots/DMCFinder.jpg" alt="Screenshot of DMC Finder" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/DMCFinder/">DMC Finder</a> <span class="pill pill-warn">Styles offline</span></h3>
+            <p>Directory connecting travel buyers with B2B destination management companies. Its linked stylesheets are no longer online.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/DMCFinder">DMCFinder</a><span>hicarty.github.io/DMCFinder</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/olddockshouse/"><img src="screenshots/olddockshouse.jpg" alt="Screenshot of The Old Docks House site" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/olddockshouse/">The Old Docks House</a> <span class="pill pill-warn">Styles offline</span></h3>
+            <p>Serviced-office site for The Old Docks House in Preston. Its linked stylesheets are no longer online.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/olddockshouse">olddockshouse</a><span>hicarty.github.io/olddockshouse</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/"><img src="screenshots/hicarty-github-io.jpg" alt="Screenshot of the hicarty.github.io pages tree" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/">Pages Tree</a></h3>
+            <p>A live tree of every public page I publish on GitHub and GitLab.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/hicarty.github.io">hicarty.github.io</a><span>hicarty.github.io</span></p>
+          </div>
+        </li>
+        <li class="card">
+          <a class="shot" href="https://hicarty.github.io/Portfolio-project/"><img src="screenshots/portfolio-project.jpg" alt="Screenshot of this portfolio" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://hicarty.github.io/Portfolio-project/">This Portfolio</a> <span class="pill">You are here</span></h3>
+            <p>Bio, services and every live site, in the Haven Carty brand.</p>
+            <p class="meta"><a class="repo" href="https://github.com/hicarty/Portfolio-project">Portfolio-project</a><span>hicarty.github.io/Portfolio-project</span></p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="section-head sub-head">
+        <p class="eyebrow">Portfolio · GitLab</p>
+        <h2>Built on GitLab, served at the edge.</h2>
+      </div>
+      <ul class="work-grid">
+        <li class="card card-wide">
+          <a class="shot" href="https://jobs.havencarty.workers.dev/"><img src="screenshots/jobs.jpg" alt="Screenshot of the Cluster Technology job posts" loading="lazy" width="1280" height="800"></a>
+          <div class="card-body">
+            <h3><a href="https://jobs.havencarty.workers.dev/">Job Posts</a></h3>
+            <p>Careers board for Cluster Technology's engineering-sample roles across the UK and Ireland.</p>
+            <p class="meta"><a class="repo" href="https://gitlab.com/masterhic/jobs">masterhic/jobs</a><span>jobs.havencarty.workers.dev</span></p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="section-head sub-head">
+        <p class="eyebrow">In the workshop</p>
+        <h2>Published, not yet live.</h2>
+        <p class="lead">These repositories have Pages switched on, but the site isn't serving yet.</p>
+      </div>
+      <ul class="shop-list">
+        <li><a href="https://github.com/hicarty/shop-1">shop-1</a><p>Made-to-order suits and hand-finished knitwear store.</p><span class="pill">Build not deployed</span></li>
+        <li><a href="https://github.com/hicarty/todo-react">todo-react</a><p>To-do list app built with React and Bootstrap.</p><span class="pill">Build not deployed</span></li>
+        <li><a href="https://github.com/hicarty/GenusPlugin">GenusPlugin</a><p>Guitar amp plugin forked from Neural Amp Modeler.</p><span class="pill">No site yet</span></li>
+        <li><a href="https://github.com/hicarty/servantleaders">servantleaders</a><p>ServantLeaders UK, home of the UX case studies.</p><span class="pill">Domain parked</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===================== Contact ===================== -->
+  <section id="contact">
+    <div class="wrap">
+      <div class="close-card">
+        <div class="contact-left">
+          <p class="eyebrow">Contact me</p>
+          <h2>Let's build the next one together.</h2>
+          <p class="accent-line">Available for projects across the UK &amp; Ireland.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a href="mailto:havencarty@proton.me">havencarty@proton.me</a></li>
+            <li><span>LinkedIn</span><a href="https://www.linkedin.com/in/havencarty">linkedin.com/in/havencarty</a></li>
+            <li><span>GitHub</span><a href="https://github.com/hicarty">github.com/hicarty</a></li>
+            <li><span>GitLab</span><a href="https://gitlab.com/masterhic">gitlab.com/masterhic</a></li>
+          </ul>
+          <a class="btn btn-inverse" href="https://cv.havencarty.com/">View my CV
+            <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M5 3h8v8M13 3 3 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          </a>
+        </div>
+        <form class="contact-form" id="contact-form">
+          <label>Your name<input type="text" name="name" autocomplete="name" required></label>
+          <label>Your email<input type="email" name="email" autocomplete="email" required></label>
+          <label>Your message<textarea name="message" rows="6" required></textarea></label>
+          <button type="submit" class="btn btn-primary">Send message</button>
+          <p class="form-note">Opens your email app with the message ready to send.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span>&copy; <span id="year">2026</span> Haven Carty · Connected products</span>
+    <span class="links">
+      <a href="https://github.com/hicarty">GitHub</a>
+      <a href="https://gitlab.com/masterhic">GitLab</a>
+      <a href="https://www.linkedin.com/in/havencarty">LinkedIn</a>
+    </span>
+  </div>
+</footer>
+
+<script>
+(function () {
+  "use strict";
+  document.getElementById("year").textContent = new Date().getFullYear();
+
+  // Tabs: Skills / Experience / Education / Certification
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function select(tab) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute("aria-selected", on ? "true" : "false");
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute("aria-controls")).hidden = !on;
+    });
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener("click", function () { select(t); });
+    t.addEventListener("keydown", function (e) {
+      var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : e.key === "Home" ? 0 : e.key === "End" ? tabs.length - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      var next = tabs[(j + tabs.length) % tabs.length];
+      select(next); next.focus();
+    });
+  });
+
+  // Contact form: compose an email (the site has no server to post to)
+  document.getElementById("contact-form").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var f = e.target;
+    var subject = "Portfolio enquiry from " + f.name.value;
+    var body = f.message.value + "\n\n" + f.name.value + "\n" + f.email.value;
+    window.location.href = "mailto:havencarty@proton.me?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(body);
+  });
+})();
+</script>
+</body>
+</html>
